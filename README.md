@@ -1,6 +1,6 @@
 # Welcome to My GitHub Profile!
 
-Hi there! I'm Rhandon — a **Network Engineer & Software Engineer** who bridges the gap between physical infrastructure and software systems. Whether I'm fusion-splicing fiber at a NAP or building a backend API with Native PHP, I bring a full-stack mindset to every layer of the stack.
+Hi there! I'm Rhandon — a **Network & Cybersecurity Specialist** with a full-stack engineering background who bridges physical network infrastructure, systems administration, and application security. Whether I'm fusion-splicing fiber at a NAP, hardening a MikroTik router, or running security scans before a production deploy, I bring an end-to-end mindset to every layer of the stack.
 
 _**BSIT in Networks & Cybersecurity** | Graduated **Magna Cum Laude** — August 20, 2026_
 
@@ -12,32 +12,47 @@ _**BSIT in Networks & Cybersecurity** | Graduated **Magna Cum Laude** — August
 
 ## About Me
 
-I'm a hybrid professional who's equally comfortable climbing poles with a fusion splicer, configuring a MikroTik router at the terminal, and writing backend logic in PHP. From farm boy to **Magna Cum Laude**—I funded my own education through freelance development and field technician work, applying every MMDC lesson to real-world problems the very next day. With a year of field experience as a cable and internet technician, a BSIT degree in Networks and Cybersecurity, and 32 software projects delivered, I bring rare versatility: I understand networks from the physical layer up, and I build the applications that run on top of them. Daily Linux user since 2024.
+I'm a hybrid IT professional equally comfortable climbing poles with a fusion splicer, configuring MikroTik routers and Active Directory servers at the terminal, and auditing backend APIs for security vulnerabilities. From farm boy to **Magna Cum Laude** I funded my own education through field technician work and full-stack development, applying every lesson to real-world infrastructure the very next day. With hands-on ISP field experience, a BSIT degree in Networks & Cybersecurity, and 30+ deployed systems, I understand networks from the physical layer all the way up to the application layer. Daily Linux user since 2024.
 
 ---
 
-## 🖥️ Software Development
+## 🏅 Certifications & Training
 
-I specialize in **backend development** with the LAMP stack, building APIs, database architectures, and server-side logic that power web and mobile applications. I also have frontend experience to deliver complete, fullstack solutions.
+- **AWS Academy Graduate — Cloud Foundations** _(Amazon Web Services)_
+- **ISC2 Candidate** _(Cybersecurity)_
+- **Cisco Networking Academy — Network Technician Career Path** _(In Progress — Packet Tracer Labs)_
+- **Google Cybersecurity Professional Certificate** _(In Progress)_
 
-**30 web & mobile apps + 2 IoT projects completed.**
+---
 
-### Featured Software Projects
+## 🌐 Network Engineering & Cybersecurity
 
-- **PH-Explorer System** — Tourist Transport Booking App for Tourist Travel Reservation; Passenger, Driver and Admin app on Playstore and Vercel [Web Link](https://ph-thonus.vercel.app/)
-- **Nova Virtual Solution** — Company Landing page deployed and setup on Hostinger migrated from GoDaddy [Web Link](https://www.novadgsolutions.com/)
-- **Smart Trashbin with Wifi** — IoT device that sorts trash and rewards users with WiFi tokens. Backend runs on Orange Pi Zero 3 with Armbian OS and Python. [GitHub Link](https://github.com/Rh4ndon/SegreGreen.git)
-- **Smart Trashbin with Charging Station** — IoT system for plastic bottle collection with networked reward mechanism. [GitHub Link](https://github.com/Rh4ndon/Ai_Smart_Trashbin.git)
-- **Dental Clinic Management System** — Fullstack web & mobile app for managing clinic operations, appointments, and patient records. [GitHub Link](https://github.com/Rh4ndon/Dental-Clinic-Management-System.git)
-- **Student Location Tracker** — Real-time tracking app using cellular and WiFi networks. [GitHub Link](https://github.com/Rh4ndon/asta_nav.git)
-- **QR Based Order System** — Networked ordering system with QR code integration. [GitHub Link](https://github.com/Rh4ndon/qr-ordering-system.git)
-- **Digital Reading Comprehension** — Bilingual reading platform with cloud-hosted voice narration for children. [GitHub Link](https://github.com/Rh4ndon/digiread.git)
-- **Fisherman Management System** — Web app for managing fishing operations and fleet data. [GitHub Link](https://github.com/Rh4ndon/fisherman-management.git)
-- **Gate Attendance System (SMS)** — SMS-based attendance management system. [GitHub Link](https://github.com/Rh4ndon/atms_sms.git)
-- **Barcode Based Attendance System** — Attendance tracking via barcode scanning. [GitHub Link](https://github.com/Rh4ndon/atms_scanner_base.git)
-- **QR Based Attendance System** — QR code attendance management. [GitHub Link](https://github.com/Rh4ndon/qr_base_attendance.git)
-- **Shop Inventory System** — Robust stock and inventory management platform. [GitHub Link](https://github.com/Rh4ndon/shop_inventory_system.git)
-- **Digital Portfolio** — Learning hub and portfolio platform deployed on cloud infrastructure. [GitHub Link](https://github.com/Rh4ndon/digital_portfolio.git)
+I've provisioned ISP and small-business networks, troubleshot physical fiber/coaxial infrastructure, administered Windows/Linux servers, and built cross-platform security monitoring scripts.
+
+### Featured Infrastructure, Networking & Security Work
+
+- **Network & Security Monitoring Tool** — Cross-platform Python utility for network performance diagnostics and security monitoring across Linux, Windows, and macOS. [GitHub Link](https://github.com/Rh4ndon/SecurityScriptProgrammingLab.git)
+- **Windows Server & Active Directory Administration** — Configured Windows Server 2019, Active Directory, Group Policy Objects (GPO), and Server Manager environments. [[View SAM Test Package]](https://docs.google.com/spreadsheets/d/1aegJ2hnGipW6yB5dtb8fsXqBRzv5ithXMNH4DNKGWXM/edit?usp=sharing)
+- **MikroTik & Mikhmon Hotspot Network Deployment** — End-to-end small-business network setup using **MikroTik RouterOS** (firewall rules, bandwidth queues, VLANs, DHCP) and **Mikhmon** for hotspot user management. _(Real-world deployment)_
+- **Field Technician — Easter Novo Cable Networks (1 Year)** — Local ISP field operations:
+  - **Fiber Optic Splicing & OTDR Testing**: Troubleshot faults at the NAP and performed **fusion splicing** to repair and extend fiber optic lines.
+  - **Coaxial Troubleshooting**: Diagnosed and resolved signal issues across taps, amplifiers, and power supplies on cable infrastructure.
+
+---
+
+## 🖥️ Software & Security Engineering
+
+Beyond core networking, I build and secure full-stack web, mobile, and IoT systems bringing Python/Bash automation, database access controls, and pre-deployment vulnerability scanning into my engineering workflow.
+
+### Selected Production & IoT Projects
+
+- **PH-Explorer System (PH-Thonus Travel & Tours OPC)** — Production tourist transport booking ecosystem featuring **3 React Native mobile apps** (Google Play & Apple App Store), **React admin/landing portals** on Vercel, and a **Supabase** backend with role-based access controls and pre-deployment security vulnerability scanning. [Web Link](https://ph-thonus.vercel.app/)
+- **Smart Trashbin with Wi-Fi Rewards** — Networked IoT waste-sorting system dispensing Wi-Fi access tokens; powered by Orange Pi Zero 3 (Armbian OS) and Python. [GitHub Link](https://github.com/Rh4ndon/SegreGreen.git)
+- **Smart Trashbin with Charging Station** — IoT plastic bottle collection system with automated networked reward controls. [GitHub Link](https://github.com/Rh4ndon/Ai_Smart_Trashbin.git)
+- **Student Location Tracker** — Real-time geolocation tracking app leveraging cellular and Wi-Fi network signals. [GitHub Link](https://github.com/Rh4ndon/asta_nav.git)
+- **Nova Virtual Solution** — Corporate web platform migrated from GoDaddy to Hostinger with DNS and SSL configuration. [Web Link](https://www.novadgsolutions.com/)
+
+_(Explore all 30+ web, mobile, and systems repositories in my [Repositories tab](https://github.com/Rh4ndon?tab=repositories).)_
 
 <div id="header" align="center">
   <img src="projects.png" alt="Screenshot of Projects List" width="600"/>
@@ -45,17 +60,24 @@ I specialize in **backend development** with the LAMP stack, building APIs, data
 
 ---
 
-## 🌐 Network Engineering
+## 🛠️ Technical Skills
 
-I've provisioned networks, troubleshooted physical infrastructure, and built monitoring tools—all with a security-first mindset grounded in my academic training.
+### Networking & Cybersecurity
 
-### Featured Network Engineering Projects & Experience
+- **Physical & Field Infrastructure**: Fiber optic fusion splicing, coaxial troubleshooting, NAP diagnostics, OTDR
+- **Routing, Switching & Wireless**: MikroTik RouterOS, Mikhmon, TCP/IP, DNS, DHCP, VLANs, Wi-Fi, Cisco Packet Tracer
+- **Security & Operations**: Firewall configuration, network security protocols, vulnerability scanning, access controls
+- **Monitoring & Scripting**: Python, Bash, shell scripting
 
-- **Network Monitoring Tool** — Cross-platform Python tool for network performance and security monitoring. Runs on Linux, Windows, and macOS. [GitHub Link](https://github.com/Rh4ndon/SecurityScriptProgrammingLab.git)
-- **Piso WiFi Network Setup** — End-to-end small-business network deployment using **MikroTik RouterOS** (firewall, queues, DHCP) and **Mikhmon** for hotspot user management. _(Real-world deployment.)_
-- **Field Technician — Easter Novo Cable Networks (1 Year)** — Local ISP field experience:
-  - **Coaxial Troubleshooting**: Diagnosed faults in taps, amplifiers, and power supplies on legacy cable TV infrastructure.
-  - **Fiber Optic Splicing**: Troubleshot at the NAP and performed **fusion splicing** to repair and extend fiber connections.
+### Systems & Cloud
+
+- **OS & Servers**: Linux (daily driver since 2024), Windows Server 2019, Active Directory, GPO, Server Manager
+- **Cloud & Containers**: AWS EC2, Docker, Supabase, Vercel, Git/GitHub
+
+### Full-Stack & IoT Development
+
+- **Web & Mobile**: React, React Native, PHP, Laravel, Django REST, FastAPI, JavaScript, Java (Android Studio)
+- **Databases & Hardware**: PostgreSQL, MySQL, SQL, Arduino, ESP32, Orange Pi (Armbian OS)
 
 ---
 
@@ -65,38 +87,14 @@ I've provisioned networks, troubleshooted physical infrastructure, and built mon
 _Mapúa Malayan Digital College_ | Aug 2022 – Aug 2026  
 **Graduated Magna Cum Laude — August 20, 2026**
 
-**Bachelor of Science in Aeronautical Engineering** _(Undergraduate — 2nd Year)_  
+**Bachelor of Science in Aeronautical Engineering** _(Undergraduate Studies)_  
 _Holy Angel University_ | Jun 2018 – Aug 2019
-
----
-
-## 🛠️ Technical Skills
-
-### Network Engineering
-
-- **Field Infrastructure**: Coaxial troubleshooting, fiber optic splicing (fusion splicer), NAP diagnostics
-- **Configuration & Management**: MikroTik RouterOS, Mikhmon, TCP/IP, DNS, DHCP, VLANs, WiFi
-- **Security**: Network security protocols, firewall configuration, secure network design
-- **Monitoring & Scripting**: Python (cross-platform tools), Bash, shell scripting
-
-### Software Development
-
-- **Backend (Specialty)**: PHP, Laravel, Django REST, MySQL, LAMP Stack
-- **Frontend**: JavaScript, Bootstrap, React Native
-- **Mobile**: Java (Android Studio), React Native
-- **IoT & Microcontrollers**: Arduino, ESP32, Orange Pi (Armbian OS), Python
-
-### Systems & Infrastructure
-
-- **OS & Servers**: Linux (daily driver since 2024), Windows Server 2019, Active Directory, GPO, Server Manager
-  [[View SAM Test Package]](https://docs.google.com/spreadsheets/d/1aegJ2hnGipW6yB5dtb8fsXqBRzv5ithXMNH4DNKGWXM/edit?usp=sharing)
-- **Cloud & Tools**: AWS EC2, Docker, Git
 
 ---
 
 ## 📬 Contact
 
-I'm open to opportunities in **Network Engineering**, **Backend Development**, or hybrid roles that leverage both skill sets. Feel free to reach out:
+I'm open to opportunities in **Network Engineering**, **Cybersecurity / SOC Operations**, **IT Infrastructure Support**, or hybrid technical roles. Feel free to connect:
 
 - 📧 **Email**: daverhandon@gmail.com
 - 💼 **LinkedIn**: [linkedin.com/in/dave-rhandon-blas-b670b1279](https://www.linkedin.com/in/dave-rhandon-blas-b670b1279)
