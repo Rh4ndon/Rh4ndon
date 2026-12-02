@@ -7,7 +7,10 @@ _**BSIT in Networks & Cybersecurity** | Graduated **Magna Cum Laude** — August
 > _"Life has no undo. But you can always commit to a better version."_
 
 <div id="header" align="center">
-  <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExaHd5OHRpOTQ3Zm41MnZybXZrc2V4eHF0cjBqbmtsZzBiemt3aWloeSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/KyFESPs2Mq72aTK8n5/giphy.gif" width="600"/>
+  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNzR0bGF6bHR3cWdxZGVmZzI3Nnc2am12N2p3N2Rhbmd6ZnlmdnJwaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif" width="600"/>
+</div>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Network+%26+Cybersecurity+Specialist;Fiber+Optics+%7C+MikroTik+%7C+Linux+%7C+Python;Physical+Layer+to+Application+Security" alt="Typing SVG" />
 </div>
 
 ## About Me
