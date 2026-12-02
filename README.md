@@ -24,6 +24,8 @@ I specialize in **backend development** with the LAMP stack, building APIs, data
 
 ### Featured Software Projects
 
+- **PH-Explorer System** — Tourist Transport Booking App for Tourist Travel Reservation; Passenger, Driver and Admin app on Playstore and Vercel [Web Link](https://ph-thonus.vercel.app/)
+- **Nova Virtual Solution** — Company Landing page deployed and setup on Hostinger migrated from GoDaddy [Web Link](https://www.novadgsolutions.com/)
 - **Smart Trashbin with Wifi** — IoT device that sorts trash and rewards users with WiFi tokens. Backend runs on Orange Pi Zero 3 with Armbian OS and Python. [GitHub Link](https://github.com/Rh4ndon/SegreGreen.git)
 - **Smart Trashbin with Charging Station** — IoT system for plastic bottle collection with networked reward mechanism. [GitHub Link](https://github.com/Rh4ndon/Ai_Smart_Trashbin.git)
 - **Dental Clinic Management System** — Fullstack web & mobile app for managing clinic operations, appointments, and patient records. [GitHub Link](https://github.com/Rh4ndon/Dental-Clinic-Management-System.git)
